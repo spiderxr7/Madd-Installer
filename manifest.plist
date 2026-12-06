@@ -12,7 +12,7 @@
                     <key>kind</key>
                     <string>software-package</string>
                     <key>url</key>
-                    <string>IPA_DIRECT_URL</string>
+                    <string>https://raw.githubusercontent.com/spiderxr7/Madd-Installer/main/com.a7ahmed.Madd-1.1.1.ipa</string>
                 </dict>
             </array>
             <key>metadata</key>
